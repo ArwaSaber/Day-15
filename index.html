@@ -1,0 +1,47 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Explorer</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Emotion Explorer</h1>
+            <p class="subtitle">Select a feeling to get definition and practical tips</p>
+        </header>
+        
+        <div class="app-content">
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="feelingSelect">Choose your current feeling:</label>
+                    <select id="feelingSelect">
+                        <option value="">-- Select a feeling --</option>
+                        <option value="happiness">Happiness</option>
+                        <option value="sadness">Sadness</option>
+                        <option value="anxiety">Anxiety</option>
+                        <option value="anger">Anger</option>
+                        <option value="frustration">Frustration</option>
+                        <option value="gratitude">Gratitude</option>
+                        <option value="excitement">Excitement</option>
+                        <option value="fear">Fear</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="output-section">
+                <div id="feelingOutput" class="feeling-card">
+                  
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Emotion Explorer - Understanding feelings and coping strategies</p>
+        </footer>
+    </div>
+    
+    <script src="./app.js"></script>
+</body>
+</html>
